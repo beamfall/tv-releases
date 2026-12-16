@@ -31,13 +31,10 @@ Beamfall requires Android-based Fire OS. It cannot run on Vega OS.
 
 1. Copy the verified APK to your Fire TV using a file transfer app or compatible USB drive.
 2. Open the APK with a file manager. If prompted, allow that app to install unknown apps
-   under **Settings → My Fire TV → Developer Options**.
+   under **Settings → My Fire TV → Developer Options**. If **Developer Options** is hidden,
+   open **My Fire TV → About**, select the device name seven times, then go back.
 3. Select **Install**, then **Open**. Turn off the file manager's installation permission
    once Beamfall is installed.
-
-If you use **Downloader** from the Amazon Appstore instead, enter the APK link above and
-select **Go**. Check the downloaded file against `SHA256SUMS` before installing it.
-Allow installation for Downloader only while you install Beamfall.
 
 ## Install on Android TV
 
